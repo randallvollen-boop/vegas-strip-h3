@@ -5,7 +5,9 @@ A 44-second MiniMax H3 short made in ComfyUI: Jessica strolls the Las Vegas Stri
 It is a remake of "Walking the Las Vegas Strip", posted to r/comfyui
 (https://www.reddit.com/r/comfyui/comments/1yost36/walking_the_las_vegas_strip/). We kept its spirit (a walk on the Strip, a monster, a run) and extended it with an arrival, a punch, mayhem and a power shot. The original is not included here.
 
-The finished film is `film/vegas-strip-jessica-720p.mp4` (rendered at 1344x768, shared here at 720p).
+Watch it on YouTube: https://youtu.be/lVx-V7AbY-g
+
+The finished film is also here as `film/vegas-strip-jessica-720p.mp4` (rendered at 1344x768, shared here at 720p).
 
 ## What is here
 
