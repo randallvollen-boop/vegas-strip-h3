@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is Jessica, the host, the woman from <Picture 2>. She looks exactly as in <Picture 2>, in the same clothes.
+<Subject 2> is Godzilla, the colossal monster as in the 2014 Godzilla film, the creature from <Picture 1>: charcoal-black volcanic hide, jagged pale-edged dorsal plates with faint electric-blue light in the deepest fissures, a broad heavy skull with small deep-set eyes.
+<Subject 1> (S1) speaks no words; only her breathing and gasps are heard, in her own voice.
+
+summary:
+Jessica strolls happily down the sunny Las Vegas Strip until the ground trembles and her smile drops into alarm.
+
+retention_analysis:
+<Subject 1>: fully_preserved - looks exactly as in <Picture 2>.
+<Subject 2>: fully_preserved - the same creature design as <Picture 1>, at the scale of a skyscraper.
+
+detailed_description:
+The target video is a photorealistic, live-action, cinematic widescreen film shot on a handheld camera, natural motion, shallow depth of field, real-world detail.
+The light: bright late-afternoon desert sun, warm golden light with long shadows under a clear pale-blue sky.
+The place: the Las Vegas Strip, a wide sunny boulevard lined with tall palm trees, giant casino hotels with gold and glass facades, glowing signs and billboards, crosswalks and busy traffic.
+[Shot 1] A medium close-up, the camera gliding backward ahead of her at walking pace. From the first frame <Subject 1> walks toward the camera along the crowded sidewalk, smiling, her eyes turning up to the casino towers, tourists strolling past behind her in soft focus.
+[Shot 2] At 00:02.800, the camera cuts to a medium side tracking shot from the street side. <Subject 1> walks along the curb from left to right with a relaxed smile, cars passing in the foreground, her head turning toward the boulevard.
+[Shot 3] At 00:05.400, the camera cuts to a close-up of the face of <Subject 1>. Her happy smile drops into wide-eyed alarm, her eyebrows lifting and her eyes turning up and to her right.
+
+The shot ends with: her eyes turning up and to her right in alarm, her lips parting.
+
+overall_soundscape:
+Busy city traffic, footsteps on the pavement and the distant murmur of tourists; from 00:05.400 a deep rumble rising under everything and the ground shaking. No spoken words. Her voice is the only voice and she says nothing.
+
+non_diegetic_music: N/A

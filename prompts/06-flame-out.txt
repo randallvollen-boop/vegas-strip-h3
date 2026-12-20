@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is Godzilla, the colossal monster as in the 2014 Godzilla film, the creature from <Picture 1>: charcoal-black volcanic hide, jagged pale-edged dorsal plates with faint electric-blue light in the deepest fissures, a broad heavy skull with small deep-set eyes.
+
+summary:
+Godzilla's blue atomic beam roars straight down the boulevard into the camera until blue fire fills the whole frame.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the same creature design as <Picture 1>, at the scale of a skyscraper.
+
+detailed_description:
+The target video is a photorealistic, live-action, cinematic widescreen film shot on a handheld camera, natural motion, shallow depth of field, real-world detail.
+The light: bright late-afternoon desert sun, warm golden light with long shadows under a clear pale-blue sky.
+The place: the Las Vegas Strip, a wide sunny boulevard lined with tall palm trees, giant casino hotels with gold and glass facades, glowing signs and billboards, crosswalks and busy traffic.
+[Shot 1] A wide shot at street level facing up the boulevard, static camera. From the first frame <Subject 1> stands far up the boulevard facing the camera, already firing, its brilliant blue atomic beam pouring into the street and blue fire roaring straight down the street toward the camera, blue fire swelling closer and closer until it fills the whole frame as a churning wall of blue flame.
+The shot ends with: the blue flame swirling and churning across the entire frame.
+
+overall_soundscape:
+The deafening rushing roar of the atomic beam growing louder and closer, crackling plasma and wind, rising to a thunderous peak. No spoken words.
+
+non_diegetic_music: N/A

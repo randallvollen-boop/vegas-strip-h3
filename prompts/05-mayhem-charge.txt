@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is Jessica, the host, the woman from <Picture 2>. She looks exactly as in <Picture 2>, in the same clothes.
+<Subject 2> is Godzilla, the colossal monster as in the 2014 Godzilla film, the creature from <Picture 1>: charcoal-black volcanic hide, jagged pale-edged dorsal plates with faint electric-blue light in the deepest fissures, a broad heavy skull with small deep-set eyes.
+<Subject 1> (S1) speaks no words; only her breathing and gasps are heard, in her own voice.
+
+summary:
+Jessica runs through the mayhem as Godzilla's dorsal plates charge electric blue, and Godzilla fires a blue atomic beam down the boulevard from behind her.
+
+retention_analysis:
+<Subject 1>: fully_preserved - looks exactly as in <Picture 2>.
+<Subject 2>: fully_preserved - the same creature design as <Picture 1>, at the scale of a skyscraper.
+
+detailed_description:
+The target video is a photorealistic, live-action, cinematic widescreen film shot on a handheld camera, natural motion, shallow depth of field, real-world detail.
+The light: bright late-afternoon desert sun, warm golden light with long shadows under a clear pale-blue sky.
+The place: the Las Vegas Strip, a wide sunny boulevard lined with tall palm trees, giant casino hotels with gold and glass facades, glowing signs and billboards, crosswalks and busy traffic.
+Scale: <Subject 2> stands about as tall as the casino towers, its head level with their rooftops.
+[Shot 1] A medium shot, the camera racing backward ahead of her. From the first frame <Subject 1> sprints toward the camera down the boulevard, away from <Subject 2>, as a car tumbles end over end across the lanes behind her and a huge billboard crashes down onto the street.
+[Shot 2] At 00:02.800, the camera cuts to a low-angle wide shot from the street of <Subject 2> facing the camera, its tail sweeping through a row of palm trees, its dorsal plates lighting up electric blue one after another from the tail up to the head.
+[Shot 3] At 00:05.400, the camera cuts to a close-up of the face of <Subject 1> running toward the camera, a soft blue glow from far behind her lighting the edge of her hair, her eyes wide as her head turns to glance back over her shoulder.
+[Shot 4] At 00:07.600, the camera cuts to a wide shot at street level in front of her, looking back up the boulevard. <Subject 1> sprints toward the camera, and far behind her <Subject 2> thrusts its head forward and fires a brilliant blue atomic beam from its open mouth into the far end of the boulevard, and a wave of blue fire bursts out and rolls down the street toward her.
+The shot ends with: the wave of blue fire rolling down the street toward her.
+
+overall_soundscape:
+Her fast footsteps and heavy breathing, a car crashing and tumbling, a billboard smashing onto the street, palm trees snapping; a rising electrical hum that grows louder and higher as the plates light, then a thunderous atomic-beam discharge and rushing plasma. Her sharp gasp at 00:05.400. No spoken words. Her voice is the only voice and she says nothing.
+
+non_diegetic_music: N/A

@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is Jessica, the host, the woman from <Picture 2>. She looks exactly as in <Picture 2>, in the same clothes.
+<Subject 2> is Godzilla, the colossal monster as in the 2014 Godzilla film, the creature from <Picture 1>: charcoal-black volcanic hide, jagged pale-edged dorsal plates with faint electric-blue light in the deepest fissures, a broad heavy skull with small deep-set eyes.
+<Subject 1> (S1) speaks no words; only her breathing and gasps are heard, in her own voice.
+
+summary:
+Godzilla steps out of the dust at the far end of the Strip, strides up the boulevard and punches through the side of a casino tower.
+
+retention_analysis:
+<Subject 1>: fully_preserved - looks exactly as in <Picture 2>.
+<Subject 2>: fully_preserved - the same creature design as <Picture 1>, at the scale of a skyscraper.
+
+detailed_description:
+The target video is a photorealistic, live-action, cinematic widescreen film shot on a handheld camera, natural motion, shallow depth of field, real-world detail.
+The light: bright late-afternoon desert sun, warm golden light with long shadows under a clear pale-blue sky.
+The place: the Las Vegas Strip, a wide sunny boulevard lined with tall palm trees, giant casino hotels with gold and glass facades, glowing signs and billboards, crosswalks and busy traffic.
+Scale: <Subject 2> stands about as tall as the casino towers, its head level with their rooftops.
+[Shot 1] A wide shot down the boulevard from street level, static camera. From the first frame <Subject 2> steps out of a wall of dust at the far end of the boulevard between two casino towers, facing the camera, the street shaking under each step.
+[Shot 2] At 00:02.800, the camera cuts to a low-angle medium shot at street level, facing the curb, of the huge clawed foot of <Subject 2> slamming down onto the boulevard, the asphalt cracking and the cars nearby bouncing.
+[Shot 3] At 00:04.800, the camera cuts to a wide side view from across the boulevard, <Subject 2> on the left of the frame facing right toward a gold casino tower on the right. <Subject 2> draws its right arm back and drives its fist forward into the side of the tower, glass and concrete exploding out of the far side and a cloud of dust rolling down onto the street.
+
+The shot ends with: glass, concrete and dust exploding out of the far side of the tower.
+
+overall_soundscape:
+Earth-shaking footsteps, car alarms, the crack of asphalt, a deep roar, then the colossal crunch of steel and concrete and a thousand windows shattering, debris raining onto cars; distant screaming crowds. No spoken words. Her voice is the only voice and she says nothing.
+
+non_diegetic_music: N/A
